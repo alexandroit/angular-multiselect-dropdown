@@ -10,9 +10,18 @@
 
 **[Documentation](https://alexandro.net/docs/angular/multiselect/)** | **[npm](https://www.npmjs.com/package/@stackline/angular-multiselect-dropdown)** | **[Issues](https://github.com/alexandroit/angular-multiselect-dropdown/issues)** | **[Repository](https://github.com/alexandroit/angular-multiselect-dropdown)**
 
-**Current package version:** `22.1.6`
+**Current package version:** `22.1.7`
 
 ---
+
+## What's new in 22.1.7
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `css-what` 8.1.0 (CVE-2026-141401), `glob` 14.0.9 (CVE-2026-144291), `vite` 8.4.4 (CVE-2026-140097).
+- Browser tests run on `@stackline/karma` 2.0.0 instead of upstream `karma` 6.4.4, whose `glob` 7 dependency has no fixed release (CVE-2026-144291).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 16).
 
 ## Why this package?
 
@@ -26,7 +35,7 @@ The Angular 22 package is compatible with Angular 22.x and was tested in a real 
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/angular-multiselect-dropdown@22.1.6` |
+| Package | `@stackline/angular-multiselect-dropdown@22.1.7` |
 | Peer: `@angular/common` | `>=22.0.0 <24.0.0` |
 | Peer: `@angular/core` | `>=22.0.0 <24.0.0` |
 | Peer: `@angular/forms` | `>=22.0.0 <24.0.0` |
@@ -76,7 +85,7 @@ Peer ranges are normally bounded to the tested Angular major. The Angular 22 lin
 ## Installation
 
 ```bash
-npm install @stackline/angular-multiselect-dropdown@22.1.6 --save-exact
+npm install @stackline/angular-multiselect-dropdown@22.1.7 --save-exact
 ```
 
 Install `22.1.6` for Angular 22.x applications. This release keeps the tested Angular behavior and the Angular 23-compatible peer range, updates the build and test baseline to Angular 22.2, ignores prototype-mutation keys in settings/template contexts, and makes headless `limitSelection` match the visual component. It keeps `<angular-multiselect>` as the documented selector and `<angular2-multiselect>` as a compatibility alias.

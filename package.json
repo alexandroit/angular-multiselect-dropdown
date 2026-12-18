@@ -1,6 +1,6 @@
 {
   "name": "@stackline/angular-multiselect-dropdown",
-  "version": "22.1.6",
+  "version": "22.1.7",
   "scripts": {
     "test:fixtures": "node tools/stackline-run-release-smoke.mjs --catalog",
     "audit:docs": "npm audit --prefix docs-src/angular-22 --audit-level=low",
@@ -46,7 +46,7 @@
     "@types/jasmine": "6.0.0",
     "@types/node": "22.20.5",
     "jasmine-core": "6.3.0",
-    "karma": "npm:@stackline/karma@1.0.4",
+    "karma": "npm:@stackline/karma@2.0.0",
     "karma-chrome-launcher": "npm:@stackline/karma-chrome-launcher@1.0.3",
     "karma-coverage": "npm:@stackline/karma-coverage@1.0.3",
     "karma-jasmine": "npm:@stackline/karma-jasmine@1.0.2",
@@ -65,7 +65,9 @@
   "overrides": {
     "karma": "$karma",
     "tslib": "$tslib",
-    "karma-jasmine": "$karma-jasmine"
+    "karma-jasmine": "$karma-jasmine",
+    "semver@>=7.0.0 <8.0.0": "7.8.6",
+    "vite@>=8.0.0 <9.0.0": "8.4.4"
   },
   "keywords": [
     "stackline",

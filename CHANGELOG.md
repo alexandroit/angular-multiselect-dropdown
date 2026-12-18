@@ -1,5 +1,12 @@
 # Changelog
 
+## 22.1.7 - 2026-12-18
+
+- Development and build dependencies moved to fixed releases: `css-what` 8.1.0 (CVE-2026-141401), `glob` 14.0.9 (CVE-2026-144291), `vite` 8.4.4 (CVE-2026-140097).
+- Browser tests run on `@stackline/karma` 2.0.0 instead of upstream `karma` 6.4.4, whose `glob` 7 dependency has no fixed release (CVE-2026-144291).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 16).
+
 ## 22.1.6 - 2026-11-05
 
 - Update the runtime and current Angular 22 documentation to the published `@stackline/tslib@1.1.0`, based on upstream tslib 2.9.1.
